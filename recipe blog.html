@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delicious Recipes Blog</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f7f7f7;
+        }
+
+        /* Header */
+        header {
+            background: #ff7043;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Navigation */
+        nav {
+            background: #333;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Container */
+        .container {
+            display: flex;
+            padding: 20px;
+        }
+
+        /* Main content */
+        .main-content {
+            flex: 3;
+            margin-right: 20px;
+        }
+
+        .recipe {
+            background: #fff;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 6px;
+        }
+
+        .recipe h2 {
+            margin-top: 0;
+        }
+
+        .stars {
+            color: gold;
+            font-size: 18px;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            flex: 1;
+            background: #fff;
+            padding: 15px;
+            border-radius: 6px;
+            height: fit-content;
+        }
+
+        /* Forms */
+        input[type="text"], input[type="email"], textarea {
+            width: 95%;
+            padding: 8px;
+            margin-top: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 10px 15px;
+            border: none;
+            background: #ff7043;
+            color: #fff;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #333;
+            color: #fff;
+            padding: 15px;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .search-bar {
+            text-align: center;
+            padding: 15px;
+        }
+
+        .search-bar input {
+            width: 60%;
+            padding: 10px;
+            border-radius: 4px;
+            border: 1px solid #bbb;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1><b>The Balanced Spoon Blog</b></h1>
+    <p>Find, share, and enjoy your favorite dishes!</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Breakfast</a>
+    <a href="#">Lunch</a>
+    <a href="#">Dinner</a>
+    <a href="#">Desserts</a>
+</nav>
+
+<div class="search-bar">
+    <input type="text" placeholder="Search for a recipe...">
+</div>
+
+<div class="container">
+    <!-- Main Recipes Section -->
+    <div class="main-content">
+
+        <div class="recipe">
+            <h2>Classic Pancakes</h2>
+            <p><strong>Rating:</strong> <span class="stars">★★★★★</span></p>
+            <p>Fluffy and delicious pancakes perfect for breakfast. Easy to make and fun to customize!</p>
+        </div>
+
+        <div class="recipe">
+            <h2>Spaghetti Bolognese</h2>
+            <p><strong>Rating:</strong> <span class="stars">★★★★☆</span></p>
+            <p>A rich and savory Italian pasta dish made with tomato sauce, minced meat, and spices.</p>
+        </div>
+
+        <div class="recipe">
+            <h2>Chocolate Chip Cookies</h2>
+            <p><strong>Rating:</strong> <span class="stars">★★★★★</span></p>
+            <p>Crispy on the edges, chewy in the center. Perfect cookies for dessert lovers!</p>
+        </div>
+
+    </div>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h3>Submit Your Recipe</h3>
+        <form>
+            <input type="text" placeholder="Recipe Name" required>
+            <textarea rows="4" placeholder="Ingredients" required></textarea>
+            <textarea rows="4" placeholder="Instructions" required></textarea>
+            <button type="submit">Submit Recipe</button>
+        </form>
+
+        <hr style="margin: 20px 0;">
+
+        <h3>Top Rated Recipes</h3>
+        <ul>
+            <li>Homemade Pizza</li>
+            <li>Garlic Bread </li>
+            <li>Vanilla Cake</li>
+            <li>Chocolate Waffles</li>
+        </ul>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2025 The Balanced Spoon Blog | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

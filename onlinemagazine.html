@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Magazine</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f4f4f4;
+        }
+
+        header {
+            background: gray;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #444;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .container {
+            display: flex;
+            padding: 20px;
+        }
+
+        .main-content {
+            flex: 3;
+            margin-right: 20px;
+        }
+
+        .article {
+            background: #fff;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 6px;
+        }
+
+        .article h2 {
+            margin-top: 0;
+        }
+
+        .sidebar {
+            flex: 1;
+            background: #fff;
+            padding: 15px;
+            border-radius: 6px;
+            height: fit-content;
+        }
+
+        .subscribe-box {
+            margin-top: 20px;
+            padding: 15px;
+            background: #222;
+            color: #fff;
+            border-radius: 6px;
+        }
+
+        input[type="email"] {
+            width: 90%;
+            padding: 8px;
+            margin-top: 8px;
+            border: none;
+            border-radius: 4px;
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 10px 15px;
+            border: none;
+            background: #ff6600;
+            color: #fff;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        footer {
+            background: gray;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1><i>Yours Truly Magazine</i></h1>
+    <p>Discover stories that shape the world.</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">World</a>
+    <a href="#">Technology</a>
+    <a href="#">Lifestyle</a>
+    <a href="#">Sports</a>
+    <a href="#">Entertainment</a>
+</nav>
+
+<div class="container">
+    <div class="main-content">
+        <div class="article">
+            <h2>Featured: Major Events Shaping the World Today</h2>
+            <p>
+                Stay updated with the latest global developments as countries navigate new challenges, opportunities, and breakthroughs.
+                Our featured report brings you a clear overview of the most important headlines of the day.
+            </p>
+        </div>
+
+        <div class="article">
+            <h2>Technology: How AI Is Changing Everyday Life</h2>
+            <p>
+                Artificial intelligence is rapidly becoming part of our daily routines—from smart assistants to healthcare tools.
+                Explore how AI is transforming industries and creating new possibilities for the future.
+            </p>
+        </div>
+
+        <div class="article">
+            <h2>Lifestyle: Simple Habits for a Healthier Life</h2>
+            <p>
+                A healthy lifestyle doesn’t require drastic changes. Learn about easy daily habits that can improve 
+                your energy, mood, and overall well-being.
+            </p>
+        </div>
+    </div>
+
+    <div class="sidebar">
+        <h3>Top Stories</h3>
+        <ul>
+            <li>Global Markets See Strong Growth</li>
+            <li>New Innovations in Mobile Technology</li>
+            <li>Top 10 Travel Destinations for 2025</li>
+            <li>Major Sports Leagues Announce New Seasons</li>
+        </ul>
+
+        <div class="subscribe-box">
+            <h3>Subscribe to Our Magazine</h3>
+            <p>Join thousands of readers and get the latest news directly in your inbox.</p>
+            <input type="email" placeholder="Enter your email">
+            <button>Subscribe</button>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2025 Yours Truly Magazine | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

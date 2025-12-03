@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trustline Estates</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f2f2f2;
+        }
+
+        header {
+            background-color:goldenrod;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #003366;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 18px;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        .property {
+            background: white;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.2);
+        }
+
+        .property img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        form input, form select, form textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+        }
+
+        form button {
+            background-color: goldenrod;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #003366;
+            color: white;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1><i>Trustline Estates</h1></i>
+        <p>Turning property into possibility.</p>
+    </header>
+
+    <nav>
+        <a href="#search">Search</a>
+        <a href="#listings">Listings</a>
+        <a href="#contact">Inquiry</a>
+    </nav>
+
+    <!-- Search Filters -->
+    <section id="search">
+        <h2>Search Properties</h2>
+
+        <form>
+            <label>Location:</label>
+            <input type="text" placeholder="Enter city or area">
+
+            <label>Property Type:</label>
+            <select>
+                <option>Apartment</option>
+                <option>Villa</option>
+                <option>Plot</option>
+                <option>Office Space</option>
+            </select>
+
+            <label>Budget (₹):</label>
+            <input type="number" placeholder="Enter your budget">
+
+            <button type="submit">Search</button>
+        </form>
+    </section>
+
+    <!-- Property Listings -->
+    <section id="listings">
+        <h2>Property Listings</h2>
+
+        <div class="property">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="Apartment">
+            <h3>Luxury 3BHK Apartment</h3>
+            <p><strong>Location:</strong> Delhi</p>
+            <p><strong>Price:</strong> ₹1.8 Cr</p>
+            <p>Spacious flat with gym, security, and parking for upto 2 vehicles.</p>
+        </div>
+
+        <div class="property">
+            <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994" alt="Villa">
+            <h3>Modern Villa</h3>
+            <p><strong>Location:</strong> Mumbai </p>
+            <p><strong>Price:</strong> ₹3.2 Cr</p>
+            <p>4 BHK villa with garden and swimming pool.</p>
+        </div>
+
+        <div class="property">
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e" alt="Office">
+            <h3>Commercial Office Space</h3>
+            <p><strong>Location:</strong> Bangalore, Whitefield</p>
+            <p><strong>Price:</strong> ₹85 Lakhs</p>
+            <p>Fully furnished office for startups.</p>
+        </div>
+    </section>
+
+    <!-- Inquiry Form -->
+    <section id="contact">
+        <h2>Property Inquiry Form</h2>
+
+        <form>
+            <label>Your Name:</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email:</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Phone:</label>
+            <input type="tel" placeholder="Enter your phone number">
+
+            <label>Property Interested In:</label>
+            <input type="text" placeholder="e.g., 3BHK Apartment">
+
+            <label>Your Message:</label>
+            <textarea rows="4" placeholder="Write your message"></textarea>
+
+            <button type="submit">Submit Inquiry</button>
+        </form>
+    </section>
+
+    <center><footer>
+        <p>© Trusline Estates</p>
+    </footer></center>
+
+</body>
+</html>

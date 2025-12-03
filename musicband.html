@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watermelon Sugar </title>
+
+    <body style="background-color: lightblue;"></body>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fafafa;
+        }
+
+        header {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #444;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 18px;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        .item-box {
+            background: white;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+            box-shadow: 0px 0px 5px rgba(0,0,0,0.2);
+        }
+
+        .gallery img, .gallery video {
+            width: 100%;
+            margin-top: 10px;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <center><header>
+        <h1>Watermelon Sugar</h1>
+        <p>Viva La Vida </p>
+    </header></center>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#music">Music</a>
+        <a href="#tour">Tour Dates</a>
+        <a href="#store">Merch Store</a>
+        <a href="#gallery">Gallery</a>
+    </nav>
+
+    <!-- Music Player Section -->
+    <section id="music">
+        <h2>Listen to Our Music</h2>
+
+        <div class="item-box">
+            <p><strong>Latest Track: "Angel Baby"</strong></p>
+            <audio controls>
+                <source src="sample.mp3" type="audio/mpeg">
+                Your browser does not support audio.
+            </audio>
+            <p>(Use any MP3 file and name it sample.mp3 to play)</p>
+        </div>
+    </section>
+
+    <!-- Tour Dates -->
+    <section id="tour">
+        <h2>Upcoming Tour Dates</h2>
+
+        <div class="item-box">
+            <h3>Mumbai – Rock Arena</h3>
+            <p>Date: 18 July 2026</p>
+            <p>Time: 7:00 PM</p>
+        </div>
+
+        <div class="item-box">
+            <h3>Delhi – Music Carnival</h3>
+            <p>Date: 25 July 2026</p>
+            <p>Time: 6:00 PM</p>
+        </div>
+
+        <div class="item-box">
+            <h3>Bangalore – Night Fiesta</h3>
+            <p>Date: 10 August 2026</p>
+            <p>Time: 8:00 PM</p>
+        </div>
+    </section>
+
+    <!-- Merchandise Store -->
+    <section id="store">
+        <h2><b>Merchandise Store</h2></b>
+
+        <div class="item-box">
+            <h3>Band T-Shirt</h3>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR93gMFD-Ds1X9Wr2KdKTCs6yXlZKUOegJ7PA&s" hight = "300" width="300">
+            <p>Price: ₹499</p>
+        </div>
+
+        <div class="item-box">
+            <h3>Guitar Pick Set</h3>
+            <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d" width="50%">
+            <p>Price: ₹19999</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+        <h2>Gallery (Photos & Videos)</h2>
+
+        <div class="gallery">
+
+            <h3>Band Photos</h3>
+            <img src="https://media.istockphoto.com/id/1391884768/vector/alternative-band-musicians-concert-with-crowd-silhouettes.jpg?s=612x612&w=0&k=20&c=vzy4deVEqBKVAGXuo5H_Bl2h9khJTq_dO2vNl_uFGCQ=" height = "500" width = "400" alt="Band Photo" >
+            <img src="https://www.shutterstock.com/image-photo/rock-band-delivers-captivating-concert-600nw-2545931607.jpg"height ="500" width = "400"alt="Stage Performance">
+
+            <h3>Live Performance Video</h3>
+            <video controls>
+                <source src="samplevideo.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+            <p>(Add a video file named samplevideo.mp4 to play)</p>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <center><footer>
+        © WATERMELON SUGAR 
+    </footer></center>
+
+</body>
+</html>
